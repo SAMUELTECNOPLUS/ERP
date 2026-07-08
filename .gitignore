@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+
+## Rider/VSCode (opcional si usas alguno)
+.idea/
+.vscode/
+
+## NuGet
+*.nupkg
+**/packages/*
+
+## Otros
+*.suo
+*.dbmlschema
