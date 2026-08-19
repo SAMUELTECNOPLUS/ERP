@@ -45,9 +45,9 @@ public class MatriculaConfiguration : IEntityTypeConfiguration<Matricula>
             .OnDelete(DeleteBehavior.Cascade);
 
         //  Relación: Matricula -> AsistenciaDetalles (Uno a Muchos)
-        builder.HasMany(m => m.AsistenciaDetalles)
-            .WithOne(ad => ad.matricula)
-            .HasForeignKey(ad => ad.IdMatricula)
+        builder.HasMany(a => a.AsistenciaDetalles)
+            .WithOne(m => m.Matricula)
+            .HasForeignKey(m => m.MatriculaId)
             .OnDelete(DeleteBehavior.Cascade);
     }
 }

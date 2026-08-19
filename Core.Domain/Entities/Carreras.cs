@@ -14,6 +14,6 @@
 
         public bool Activa { get; set; } = true;
 
-    public ICollection<Matricula> Matricula { get; set; } = new List<Matricula>(); //
+    public ICollection<Matricula> Matriculas { get; set; } = new List<Matricula>(); 
         
     }

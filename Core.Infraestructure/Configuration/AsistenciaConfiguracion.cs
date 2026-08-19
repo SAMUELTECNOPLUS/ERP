@@ -20,9 +20,6 @@ public class AsistenciaConfiguracion : IEntityTypeConfiguration<Asistencias>
             .IsRequired()
             .HasColumnType("date");
 
-        builder.Property(a => a.Presentes)
-            .IsRequired();
-
         builder.Property(a => a.Observacion)
             .HasMaxLength(250)
             .IsRequired(false);

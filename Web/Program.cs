@@ -1,4 +1,6 @@
 
+using Core.Application.Repositories.IUnitOfWork;
+using Core.Infraestructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace Web
@@ -14,6 +16,8 @@ namespace Web
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
+            builder.Services.AddScoped(typeof(GenericRepository<>), typeof(GenericRepository<>));
+            builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
             builder.Services.AddDbContext<ERPAplicationDbContext>(options =>
             {
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));

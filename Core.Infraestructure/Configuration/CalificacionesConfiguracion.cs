@@ -27,9 +27,6 @@ public class CalificacionesConfiguracion : IEntityTypeConfiguration<Calificacion
             .HasPrecision(5, 2)
             .IsRequired();
 
-        builder.Property(c => c.PromedioFinal)
-            .HasPrecision(5, 2)
-            .IsRequired();
 
         builder.Property(c => c.NotaFinal)
             .HasPrecision(5, 2)

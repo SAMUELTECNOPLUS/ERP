@@ -37,11 +37,12 @@ public class MateriasConfiguration : IEntityTypeConfiguration<Materias>
             .IsRequired()
             .HasDefaultValue(true);
 
- 
+
 
         //  Relación Muchos a Muchos: Materias <-> Cursos
         // De igual forma, mapea la relación de asignación de materias por curso.
-        builder.HasMany(m => m.Cursos)
-            .WithMany(c => c.Materia);
+        builder.HasMany(c => c.Cursos)
+            .WithMany(m => m.Materias)
+            .UsingEntity(c => c.ToTable("MateriasCursos"));
     }
 }

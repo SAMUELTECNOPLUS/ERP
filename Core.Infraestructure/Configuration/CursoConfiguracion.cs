@@ -42,9 +42,5 @@ public class CursosConfiguration : IEntityTypeConfiguration<Cursos>
             .HasForeignKey(a => a.CursoId)
             .OnDelete(DeleteBehavior.Cascade); // Si se llega a borrar el curso, se limpia su historial de asistencia diario
 
-        //  Relación Muchos a Muchos: Cursos <-> Materias
-        // EF Core creará una tabla intermedia llamada "CursoMaterias" de forma automática
-        builder.HasMany(c => c.Materia)
-            .WithMany(); // O .WithMany(m => m.Cursos) si Materias tiene una colección de Cursos
     }
 }

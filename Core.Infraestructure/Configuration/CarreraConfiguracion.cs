@@ -16,10 +16,5 @@ public class CarreraConfiguracion : IEntityTypeConfiguration<Carreras>
         builder.ToTable("Carrera");
         builder.HasKey(c => c.IdCarreras);
 
-       
-            
-
-
-
     }
 }

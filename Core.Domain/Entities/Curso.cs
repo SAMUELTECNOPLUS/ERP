@@ -21,7 +21,7 @@ public class Cursos
     public Horarios Horarios { get; set; }
 
     // Colecciones
-    public ICollection<Materias> Materia { get; set; } = new List<Materias>();
+    public ICollection<Materias> Materias { get; set; } = new List<Materias>();
     public ICollection<Matricula> Matriculas { get; set; } = new List<Matricula>();
     public ICollection<Asistencias> Asistencias { get; set; } = new List<Asistencias>();
     
