@@ -7,8 +7,20 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="DTOS\CarreraDTO\**" />
+    <Compile Remove="DTOS\CursoDTO\**" />
+    <EmbeddedResource Remove="DTOS\CarreraDTO\**" />
+    <EmbeddedResource Remove="DTOS\CursoDTO\**" />
+    <None Remove="DTOS\CarreraDTO\**" />
+    <None Remove="DTOS\CursoDTO\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Core.Domain\Core.Domain.csproj" />
-    <ProjectReference Include="..\Core.Infraestructure\Core.Infraestructure.csproj" />
   </ItemGroup>
 
 </Project>
